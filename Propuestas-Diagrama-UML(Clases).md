@@ -2,7 +2,7 @@
 
 <details>
   <summary>Diagrama</summary>
-    ![diagrama de clases](https://github.com/user-attachments/assets/274e0e0c-4eb7-4593-9b43-f9f70972c4d8)
+    ![diagrama de clases](https://private-user-images.githubusercontent.com/126937335/421174166-274e0e0c-4eb7-4593-9b43-f9f70972c4d8.PNG?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDE2NjQ0NTUsIm5iZiI6MTc0MTY2NDE1NSwicGF0aCI6Ii8xMjY5MzczMzUvNDIxMTc0MTY2LTI3NGUwZTBjLTRlYjctNDU5My05YjQzLWY5ZjcwOTcyYzRkOC5QTkc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwMzExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDMxMVQwMzM1NTVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zMDY1YzMxYTFkMDQwOGMzNWVmYzMzZTU3YjczZmUxYjk2NzI2OTE4OTIxM2MyYjYxZGMzYmI1YjEzZjU0MmE0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.dyVsBpgJqxHc6Pg2TVjw9slO3Sx5HNUc2eeUIZ_q9_g)
 </details>
 
 ![diagrama de clases](https://github.com/user-attachments/assets/274e0e0c-4eb7-4593-9b43-f9f70972c4d8)

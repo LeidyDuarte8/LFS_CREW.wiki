@@ -1,4 +1,6 @@
-# Steven diagrama
+# Michael Steven diagrama
 
-
-![diagrama de clases](https://github.com/user-attachments/assets/def8d6b6-e4a8-4e66-b5ca-da4dbcf59bb0)
+<details>
+  <summary>Diagrama</summary>
+    ![diagrama de clases](https://github.com/user-attachments/assets/274e0e0c-4eb7-4593-9b43-f9f70972c4d8)
+</details>

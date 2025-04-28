@@ -8,3 +8,7 @@
 
 # Juan Felipe Diagrama
 ![Screenshot 2025-03-11 163943](https://github.com/user-attachments/assets/5836cff3-dc28-4e40-9493-45c2aac8d095)
+
+#Leidy
+![image](https://github.com/user-attachments/assets/2bdb3856-df51-4ebf-ac16-5c4d75ce73b8)
+Leidy

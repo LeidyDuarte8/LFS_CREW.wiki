@@ -22,22 +22,7 @@ HU09: Como estudiante, quiero consultar el historial de libros que he solicitado
 
 # Número de Sprints y Velocidad del Equipo
 Se estiman 2 sprints para el desarrollo de las HU esenciales.
-<li><p><span>Cada sprint tiene una duración de 2 semanas.</span></p></li><li><p><span>Velocidad del equipo: 4 HU por sprint.</span></p></li></ul>
-Sprint | Historias de Usuario | Puntos de Historia
--- | -- | --
-1 | HU01, HU02, HU06, HU07 | 4
-2 | HU03, HU04, HU05, HU08, HU09 | 5
 
-<!--EndFragment-->
-</body>
-</html><html>
-<body>
-<!--StartFragment--><h3 data-pm-slice="1 3 []"><span>Número de Sprints y Velocidad del Equipo</span></h3><ul data-spread="false"><li><p><span>Se estiman 2 sprints para el desarrollo de las HU esenciales.</span></p></li><li><p><span>Cada sprint tiene una duración de 2 semanas.</span></p></li><li><p><span>Velocidad del equipo: 4 HU por sprint.</span></p></li></ul>
-Sprint | Historias de Usuario | Puntos de Historia
--- | -- | --
-1 | HU01, HU02, HU06, HU07 | 4
-2 | HU03, HU04, HU05, HU08, HU09 | 5
+Cada sprint tiene una duración de 2 semanas.
 
-<!--EndFragment-->
-</body>
-</html>
+Velocidad del equipo: 4 HU por sprint.

@@ -19,3 +19,23 @@ HU07: Como estudiante, quiero buscar y visualizar los libros disponibles en el c
 HU08: Como estudiante, quiero ver la lista de libros que tengo en préstamo actualmente y la fecha límite de devolución para gestionar mis devoluciones.
 
 HU09: Como estudiante, quiero consultar el historial de libros que he solicitado en préstamo para llevar un registro personal.
+
+<span>Número de Sprints y Velocidad del Equipo</span></h3><ul data-spread="false"><li><p><span>Se estiman 2 sprints para el desarrollo de las HU esenciales.</span></p></li><li><p><span>Cada sprint tiene una duración de 2 semanas.</span></p></li><li><p><span>Velocidad del equipo: 4 HU por sprint.</span></p></li></ul>
+Sprint | Historias de Usuario | Puntos de Historia
+-- | -- | --
+1 | HU01, HU02, HU06, HU07 | 4
+2 | HU03, HU04, HU05, HU08, HU09 | 5
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment--><h3 data-pm-slice="1 3 []"><span>Número de Sprints y Velocidad del Equipo</span></h3><ul data-spread="false"><li><p><span>Se estiman 2 sprints para el desarrollo de las HU esenciales.</span></p></li><li><p><span>Cada sprint tiene una duración de 2 semanas.</span></p></li><li><p><span>Velocidad del equipo: 4 HU por sprint.</span></p></li></ul>
+Sprint | Historias de Usuario | Puntos de Historia
+-- | -- | --
+1 | HU01, HU02, HU06, HU07 | 4
+2 | HU03, HU04, HU05, HU08, HU09 | 5
+
+<!--EndFragment-->
+</body>
+</html>

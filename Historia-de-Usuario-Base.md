@@ -4,7 +4,7 @@
 # Justificación:
  Es una historia crítica para el funcionamiento del sistema de préstamos. Garantiza el flujo principal de uso para los usuarios y bibliotecarios.
 
-#Criterios de Aceptación
+# Criterios de Aceptación
 
 El sistema debe permitir seleccionar el libro a prestar.
 

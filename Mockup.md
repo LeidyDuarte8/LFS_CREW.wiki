@@ -17,7 +17,7 @@ El estudiante queda registrado en la base de datos con rol "usuario".
 
 ![image](https://github.com/user-attachments/assets/b9847d1f-300f-4c98-b4c9-2881e91a1ef4)
 
-#HU2 – Registro de Libros
+## HU2 – Registro de Libros
 Descripción:
 Como bibliotecario, quiero registrar libros con su información completa para mantener actualizado el catálogo.
 
@@ -36,7 +36,7 @@ Mockup:
 
 ![image](https://github.com/user-attachments/assets/384a21ff-4542-416b-8087-72a4c93f3f27)
 
-HU3 – Búsqueda de Libros
+## HU3 – Búsqueda de Libros
 Descripción:
 Como estudiante, quiero buscar libros por título, autor o categoría para encontrarlos fácilmente.
 
@@ -54,7 +54,7 @@ Mockup:
 
 ![image](https://github.com/user-attachments/assets/b04a0099-1149-4c73-ab4e-1127fc8fd344)
 
-HU4 – Reserva de Libros
+## HU4 – Reserva de Libros
 Descripción:
 Como estudiante, quiero reservar libros disponibles para asegurarme de que pueda retirarlos luego.
 

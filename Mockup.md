@@ -1,4 +1,4 @@
-#HU1 – Registro de Estudiante
+##HU1 – Registro de Estudiante
 Descripción:
 Como estudiante, quiero registrarme con mi correo institucional para acceder al sistema de biblioteca.
 
